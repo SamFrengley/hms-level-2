@@ -1,0 +1,8 @@
+Checking the interpolated formulas over Q(u,v), not at numerical samples.
+H done 0.7210195064544678 terms 4407
+M done 1.6777918338775635
+h-composition: exact PASS 1.69327974319458
+N done 4.843823671340942
+g-composition: exact PASS 10.846184015274048
+All exact composition identities passed.
+Magma formula coefficient consistency: all 12 polynomial identities PASS

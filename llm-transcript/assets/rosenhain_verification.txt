@@ -1,0 +1,9 @@
+Cubic and discriminant identities: PASS
+First quintic = 2*product(X-c/e_i): PASS
+Remaining cubic roots and simplified lambda_1: PASS
+Satake quartic and its four Igusa--Clebsch invariants: PASS
+Displayed quintic I_2 identity over Q(a,b): PASS
+Displayed quintic I_4 identity over Q(a,b): PASS
+Displayed quintic I_6 identity over Q(a,b): PASS
+Displayed quintic I_10 identity over Q(a,b): PASS
+All exact checks passed in 7.28 seconds.

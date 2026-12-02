@@ -1,0 +1,237 @@
+{
+  "archive_filename": "conversation_archive.md",
+  "archive_utf8_bytes": 28146,
+  "archive_sha256": "4c9bd292534adc30632b20db8f9da5263ceab8c52c62ba0061aa843968fb86ca",
+  "scope": "Accessible current-conversation content before the export request only.",
+  "conversational_message_count": 10,
+  "user_message_count": 5,
+  "assistant_response_count": 5,
+  "visible_assistant_timing_summary_count": 5,
+  "total_labeled_block_count": 15,
+  "code_block_count": 12,
+  "original_linked_artifact_count": 7,
+  "original_bundle_member_count": 6,
+  "independent_platform_transcript_completeness_verified": false,
+  "limitations": [
+    "No platform-level transcript was available for independent source-text or completeness comparison.",
+    "Additional intermediate messages or tool exchanges, if not supplied in the accessible context, are unavailable and cannot be checked.",
+    "Private internal reasoning is not included. Only the five accessible timing summaries are exported.",
+    "Original message timestamps and internal message identifiers were not available; the indices are archival labels, not platform identifiers.",
+    "No original image payloads occur in the accessible conversation."
+  ],
+  "verification_checks": {
+    "all_15_staged_bodies_match_assembled_markdown": true,
+    "chronological_label_order": true,
+    "code_fences_balanced_per_block": true,
+    "latex_delimiters_balanced_per_block": true,
+    "all_7_original_artifact_links_preserved_and_files_included": true,
+    "artifact_copies_byte_identical_to_mounted_originals": true,
+    "all_6_existing_zip_members_retrieved_without_modification": true,
+    "original_zip_integrity_passed": true,
+    "export_request_and_response_excluded": true
+  },
+  "messages": [
+    {
+      "index": 1,
+      "speaker": "USER",
+      "kind": "message",
+      "utf8_bytes": 4001,
+      "sha256": "6bb2c7b3beaeb731674d8c545c666e8434a66502edae066b0f79a35b6b1cdcb8",
+      "code_blocks": 5
+    },
+    {
+      "index": 2,
+      "speaker": "ASSISTANT",
+      "kind": "visible_timing_summary",
+      "utf8_bytes": 18,
+      "sha256": "1d78fdc5459acf8d601d801313e0040fad98a6769403a3d982c8e5dfd2798e9a",
+      "code_blocks": 0
+    },
+    {
+      "index": 3,
+      "speaker": "ASSISTANT",
+      "kind": "message",
+      "utf8_bytes": 8284,
+      "sha256": "e3f5f94f2c7be196526c8d6f6ae760edcaf03a963bc078602ce50122e07af5b0",
+      "code_blocks": 1
+    },
+    {
+      "index": 4,
+      "speaker": "USER",
+      "kind": "message",
+      "utf8_bytes": 107,
+      "sha256": "f9843edf2a3dd823d5e585e87b4f651108de2489c66836adc275a55789ab8cb7",
+      "code_blocks": 0
+    },
+    {
+      "index": 5,
+      "speaker": "ASSISTANT",
+      "kind": "visible_timing_summary",
+      "utf8_bytes": 17,
+      "sha256": "15f35b4b8942a81526f1ea2f110938d68bba404d96d975a545efcc52700d5048",
+      "code_blocks": 0
+    },
+    {
+      "index": 6,
+      "speaker": "ASSISTANT",
+      "kind": "message",
+      "utf8_bytes": 5395,
+      "sha256": "bc7fbbd6f41329046fcb869244bbe84098794be82ea635322dbde65a711d547b",
+      "code_blocks": 1
+    },
+    {
+      "index": 7,
+      "speaker": "USER",
+      "kind": "message",
+      "utf8_bytes": 228,
+      "sha256": "3eb782d8c4aabe1894204ca35b936fc70a0638be6d7900ac479243918d669470",
+      "code_blocks": 0
+    },
+    {
+      "index": 8,
+      "speaker": "ASSISTANT",
+      "kind": "visible_timing_summary",
+      "utf8_bytes": 18,
+      "sha256": "fa268d04154a71fde476411184de43aeec574ca4107c3507f7156a9e53b0b36a",
+      "code_blocks": 0
+    },
+    {
+      "index": 9,
+      "speaker": "ASSISTANT",
+      "kind": "message",
+      "utf8_bytes": 1630,
+      "sha256": "4d03df161e8feda321e6cfc4310cf801d8c6d21bc40eccc1f07c6ff4e47782cc",
+      "code_blocks": 1
+    },
+    {
+      "index": 10,
+      "speaker": "USER",
+      "kind": "message",
+      "utf8_bytes": 253,
+      "sha256": "49ef729dd7172f25cc70a1e0516febb3fa415bb0da2aceb730d0d2c137cf10bc",
+      "code_blocks": 0
+    },
+    {
+      "index": 11,
+      "speaker": "ASSISTANT",
+      "kind": "visible_timing_summary",
+      "utf8_bytes": 17,
+      "sha256": "bfc007f1ffcddf83289891060b509a1c47f8f29b39f20b8e7c217dbcbf068c23",
+      "code_blocks": 0
+    },
+    {
+      "index": 12,
+      "speaker": "ASSISTANT",
+      "kind": "message",
+      "utf8_bytes": 1451,
+      "sha256": "352ba0c606e00ad47e07ae86adff7b69d96c2256b28cd9f0241ac313e700621d",
+      "code_blocks": 2
+    },
+    {
+      "index": 13,
+      "speaker": "USER",
+      "kind": "message",
+      "utf8_bytes": 202,
+      "sha256": "74de3758fd1efd57baef8da0af54427832d29b93c29ed98a874c829c78b3f2f3",
+      "code_blocks": 0
+    },
+    {
+      "index": 14,
+      "speaker": "ASSISTANT",
+      "kind": "visible_timing_summary",
+      "utf8_bytes": 17,
+      "sha256": "9b4c34e25746d21984ac768263b6691466d340b91453f04477f2d8cb20f19536",
+      "code_blocks": 0
+    },
+    {
+      "index": 15,
+      "speaker": "ASSISTANT",
+      "kind": "message",
+      "utf8_bytes": 2667,
+      "sha256": "a9fc91020ae3ef60178f44718675cdebbcfa57a7adfcfe47fb164a9d25655235",
+      "code_blocks": 2
+    }
+  ],
+  "original_artifacts": [
+    {
+      "filename": "rosenhain_X5.m",
+      "original_download_link": "sandbox:/mnt/data/rosenhain_X5.m",
+      "bytes": 2212,
+      "sha256": "f0a0cd269c9bab49068ac932e88cdd8320f372a02c3af81425ea3079b6eb3e8c"
+    },
+    {
+      "filename": "verify_rosenhain_X5.py",
+      "original_download_link": "sandbox:/mnt/data/verify_rosenhain_X5.py",
+      "bytes": 6754,
+      "sha256": "59268dc60c9a87e1f2e743482f04343ab1be05114ccb04dca37b1e346ff1a46b"
+    },
+    {
+      "filename": "rosenhain_verification.txt",
+      "original_download_link": "sandbox:/mnt/data/rosenhain_verification.txt",
+      "bytes": 431,
+      "sha256": "3559040edc99d03ed1855a87509eb0f20b627919e4b30bb727882a5b4bcca6bd"
+    },
+    {
+      "filename": "forgetful_X5.m",
+      "original_download_link": "sandbox:/mnt/data/forgetful_X5.m",
+      "bytes": 4668,
+      "sha256": "4f75fe79d969eee8aeded1721c20a43e6e1963bf18798aa269d4ff4a14ea3594"
+    },
+    {
+      "filename": "forgetful_X5_equations.txt",
+      "original_download_link": "sandbox:/mnt/data/forgetful_X5_equations.txt",
+      "bytes": 3495,
+      "sha256": "6d3124b92d4ff79c72fb4be741b9596bd64f588b2b1b08e2e6bbe714429d113f"
+    },
+    {
+      "filename": "forgetful_X5_complete.zip",
+      "original_download_link": "sandbox:/mnt/data/forgetful_X5_complete.zip",
+      "bytes": 7254,
+      "sha256": "62b0a69174268b8d7b6eb5e1881e03976ac25e84b0bd4ed8d4c44a85c4faf1e5"
+    },
+    {
+      "filename": "forgetful_verification.txt",
+      "original_download_link": "sandbox:/mnt/data/forgetful_verification.txt",
+      "bytes": 364,
+      "sha256": "53eb9bf86698a2bc453e8564a0461398d4f1ff8fe73b26379bb3c2ee2da4715c"
+    }
+  ],
+  "unpacked_original_bundle_members": [
+    {
+      "filename": "forgetful_X5.m",
+      "package_path": "forgetful_X5_complete_unpacked/forgetful_X5.m",
+      "bytes": 4668,
+      "sha256": "4f75fe79d969eee8aeded1721c20a43e6e1963bf18798aa269d4ff4a14ea3594"
+    },
+    {
+      "filename": "forgetful_X5_equations.txt",
+      "package_path": "forgetful_X5_complete_unpacked/forgetful_X5_equations.txt",
+      "bytes": 3495,
+      "sha256": "6d3124b92d4ff79c72fb4be741b9596bd64f588b2b1b08e2e6bbe714429d113f"
+    },
+    {
+      "filename": "forgetful_numerators.json",
+      "package_path": "forgetful_X5_complete_unpacked/forgetful_numerators.json",
+      "bytes": 5571,
+      "sha256": "265982e192cae63a3618526eff1323f111090dcc85a984dd0872b976abacabc8"
+    },
+    {
+      "filename": "verify_forgetful_X5.py",
+      "package_path": "forgetful_X5_complete_unpacked/verify_forgetful_X5.py",
+      "bytes": 4207,
+      "sha256": "d431e7a1cf10426116a9a9bffad50f0f7f56442f861ed9a49838bba75e10debd"
+    },
+    {
+      "filename": "forgetful_verification.txt",
+      "package_path": "forgetful_X5_complete_unpacked/forgetful_verification.txt",
+      "bytes": 364,
+      "sha256": "53eb9bf86698a2bc453e8564a0461398d4f1ff8fe73b26379bb3c2ee2da4715c"
+    },
+    {
+      "filename": "forgetful_README.txt",
+      "package_path": "forgetful_X5_complete_unpacked/forgetful_README.txt",
+      "bytes": 733,
+      "sha256": "dada8c4adc86c84944caf5283566eed70b6ff45d41c8a490e2aef796278c9579"
+    }
+  ]
+}
